@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Вертикально расположение блоков</title>
+<style>
+    body {
+        margin: 0;
+        background: #ffffff;
+        font-family: Arial;
+    }
+
+    .container {
+        margin: 60px;
+    }
+
+    .box {
+        display: inline-block;
+        padding: 20px 30px;
+        font-size: 18px;
+        color: #222;
+    }
+
+    .box1 {
+        background: #a8353e;
+    }
+
+    .box2 {
+        background: #dab129;
+        margin-left: -5px;  
+        transform: translateY(100%);
+    }
+
+    .box3 {
+        background: #2dc3b6;
+        margin-left: -4px;   
+        transform: translateY(200%);
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="box box1">Крутой блок, верно?</div>
+    <div class="box box2">Но посмотрите на этот</div>
+    <div class="box box3">Хотя чего там, этот самый крутой</div>
+</div>
+
+</body>
+</html>

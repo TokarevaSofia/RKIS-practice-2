@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Отступы между блоками</title>
+<style>
+    body {
+        margin: 0;
+        background: #eee;
+        font-family: Arial, sans-serif;
+    }
+
+    .row {
+        display: flex;
+        width: 100%;
+        padding: 50px;
+        box-sizing: border-box;
+        gap: 200px; 
+    }
+
+    .block {
+        flex: 1; 
+        padding: 25px;
+        font-size: 20px;
+        color: #222;
+    }
+
+    .left {
+        background: #75d1ca;
+    }
+
+    .right {
+        background: #983fd7;
+    }
+</style>
+</head>
+<body>
+
+<div class="row">
+    <div class="block left">Блок слева</div>
+    <div class="block right">Блок с отступом справа</div>
+</div>
+
+</body>
+</html>
